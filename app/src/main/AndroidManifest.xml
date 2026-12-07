@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Vibracion (respuesta haptica). Es un permiso "normal": no se pide en tiempo de ejecucion. -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- Mapa de servicios: conexion y ubicacion (se pide en tiempo de ejecucion al abrir el mapa). -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <!-- La app sigue instalandose en equipos sin vibrador, GPS o acelerometro. -->
+    <uses-feature android:name="android.hardware.location.gps" android:required="false" />
+    <uses-feature android:name="android.hardware.sensor.accelerometer" android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.VitaCar">
+
+        <!-- API Key de Google Maps: se inyecta desde local.properties (MAPS_API_KEY) via Gradle. -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="${MAPS_API_KEY}" />
+
+        <activity android:name=".LoginActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".DashboardActivity" android:exported="false">
+        </activity>
+        <activity android:name=".CombustibleActivity" android:exported="false">
+        </activity>
+        <activity android:name=".KilometrajeActivity" android:exported="false">
+        </activity>
+        <activity android:name=".FallasActivity" android:exported="false">
+        </activity>
+        <activity android:name=".MantenimientoActivity" android:exported="false">
+        </activity>
+        <activity android:name=".PartidaActivity" android:exported="false">
+        </activity>
+        <activity android:name=".LlegadaActivity" android:exported="false">
+        </activity>
+        <activity android:name=".PerfilActivity" android:exported="false">
+        </activity>
+        <activity android:name=".HistorialActivity" android:exported="false">
+        </activity>
+        <activity android:name=".ServiciosMapActivity" android:exported="false">
+        </activity>
+
+    </application>
+
+</manifest>

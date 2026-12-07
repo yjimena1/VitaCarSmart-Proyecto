@@ -1,0 +1,68 @@
+plugins {
+    id 'com.android.application'
+}
+
+// ---------------------------------------------------------------------------
+// API KEY de Google (Maps SDK for Android + Places API)
+// Se lee de local.properties (archivo NO versionado, ver .gitignore):
+//     MAPS_API_KEY=COLOCA_AQUI_TU_API_KEY
+// Opcional: PLACES_API_KEY=... si quieres una clave distinta para Places.
+// Si no se define, Places usa MAPS_API_KEY. Tambien se acepta la variable de
+// entorno MAPS_API_KEY (util para CI).
+// ---------------------------------------------------------------------------
+def localProps = new Properties()
+def localFile = rootProject.file('local.properties')
+if (localFile.exists()) {
+    localFile.withInputStream { localProps.load(it) }
+}
+def PLACEHOLDER = 'COLOCA_AQUI_TU_API_KEY'
+def limpiarClave = { String valor ->
+    if (valor == null) return ''
+    def v = valor.trim().replaceAll('[^A-Za-z0-9_\\-]', '')
+    return (v.isEmpty() || v == PLACEHOLDER) ? '' : v
+}
+def mapsKey = limpiarClave(localProps.getProperty('MAPS_API_KEY') ?: System.getenv('MAPS_API_KEY'))
+def placesKey = limpiarClave(localProps.getProperty('PLACES_API_KEY')) ?: mapsKey
+
+android {
+    namespace 'com.vitacar.smart'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.vitacar.smart"
+        minSdk 26
+        targetSdk 34
+        versionCode 2
+        versionName "1.1"
+
+        // Valor que se inyecta en AndroidManifest.xml (com.google.android.geo.API_KEY).
+        // Si no hay clave se usa un texto descriptivo: la app NO carga el mapa en ese caso.
+        manifestPlaceholders = [MAPS_API_KEY: mapsKey.isEmpty() ? 'KEY_NO_CONFIGURADA' : mapsKey]
+
+        buildConfigField "boolean", "MAPS_KEY_CONFIGURED", mapsKey.isEmpty() ? "false" : "true"
+        buildConfigField "String", "PLACES_API_KEY", "\"${placesKey}\""
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'com.google.android.material:material:1.12.0'
+
+    // Google Maps + ubicacion (GPS). Versiones estables compatibles con compileSdk 34.
+    implementation 'com.google.android.gms:play-services-maps:18.2.0'
+    implementation 'com.google.android.gms:play-services-location:21.3.0'
+}

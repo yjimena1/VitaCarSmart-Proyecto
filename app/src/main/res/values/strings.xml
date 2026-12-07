@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VitaCar Smart</string>
+    <string name="title_combustible">Registro de combustible</string>
+    <string name="title_kilometraje">Registro de kilometraje</string>
+    <string name="title_fallas">Reportar falla</string>
+    <string name="title_mantenimiento">Mantenimiento del vehículo</string>
+    <string name="title_partida">Registrar partida</string>
+    <string name="title_llegada">Registrar llegada</string>
+    <string name="title_perfil">Mi perfil</string>
+    <string name="title_historial">Historial</string>
+    <string name="btn_registrar">Registrar</string>
+    <string name="btn_enviar_reporte">Enviar reporte</string>
+    <string name="btn_registrar_partida">Registrar partida</string>
+    <string name="btn_registrar_llegada">Registrar llegada</string>
+    <string name="btn_volver">Volver al inicio</string>
+    <string name="msg_demo">Vista de demostración: la información no se guarda</string>
+    <string name="nav_inicio">Inicio</string>
+    <string name="nav_historial">Historial</string>
+    <string name="nav_perfil">Perfil</string>
+
+    <!-- Mapa de servicios -->
+    <string name="title_mapa">Mapa de servicios</string>
+    <string name="nav_mapa">Mapa</string>
+    <string name="acceso_mapa_titulo">MAPA DE SERVICIOS</string>
+    <string name="acceso_mapa_sub">Gasolineras, talleres y vulcanizadoras cercanas</string>
+    <string name="cat_gasolineras">Gasolineras</string>
+    <string name="cat_talleres">Talleres</string>
+    <string name="cat_vulcanizadoras">Vulcanizadoras</string>
+    <string name="cat_otros">Otros servicios</string>
+    <string name="btn_buscar_cercanos">Buscar cercanos</string>
+    <string name="cd_mi_ubicacion">Centrar en mi ubicación</string>
+    <string name="cd_actualizar">Actualizar resultados</string>
+    <string name="btn_como_llegar">Cómo llegar</string>
+    <string name="btn_conceder_permiso">Conceder permiso</string>
+    <string name="btn_abrir_ajustes">Abrir ajustes</string>
+    <string name="btn_activar_gps">Activar GPS</string>
+    <string name="btn_reintentar">Reintentar</string>
+    <string name="map_sin_api_key">Falta configurar la API Key de Google. Abre local.properties, reemplaza COLOCA_AQUI_TU_API_KEY por tu clave y sincroniza Gradle (ver README).</string>
+    <string name="map_sin_permiso">Necesito el permiso de ubicación para mostrar tu posición y buscar lugares cercanos.</string>
+    <string name="map_permiso_denegado">Permiso de ubicación denegado. Puedes concederlo desde los ajustes de la aplicación.</string>
+    <string name="map_gps_desactivado">El GPS está desactivado. Actívalo para encontrar lugares cerca de ti.</string>
+    <string name="map_sin_ubicacion">No se pudo obtener tu ubicación actual. Verifica que el GPS tenga señal e inténtalo de nuevo.</string>
+    <string name="map_sin_conexion">Sin conexión a internet. Conéctate a una red y vuelve a intentarlo.</string>
+    <string name="map_error_servicio">No se pudo consultar Google Places (código %1$d). Revisa que Places API (New) esté habilitada y que la clave no tenga restricciones incorrectas.\n%2$s</string>
+    <string name="map_error_generico">Ocurrió un error al buscar lugares. Inténtalo de nuevo.</string>
+    <string name="map_buscando">Buscando…</string>
+    <string name="map_sin_resultados">No se encontraron lugares de esta categoría en un radio de %1$s.</string>
+    <string name="map_resultados">%1$d lugares en un radio de %2$s</string>
+    <string name="map_sin_app_mapas">No hay ninguna aplicación disponible para abrir el mapa.</string>
+    <string name="lugar_abierto">Abierto ahora</string>
+    <string name="lugar_cerrado">Cerrado ahora</string>
+    <string name="lugar_sin_direccion">Dirección no disponible</string>
+    <string name="lugar_sin_nombre">Establecimiento sin nombre</string>
+    <string name="lugar_calificacion">★ %1$.1f (%2$d)</string>
+    <string name="lugar_distancia">A %1$s</string>
+
+    <!-- Preferencias (Perfil) -->
+    <string name="pref_titulo">Preferencias</string>
+    <string name="pref_vibracion">Vibración al tocar botones</string>
+    <string name="pref_vibracion_desc">Vibración corta y sutil en botones y menús. Se desactiva sola si el equipo no tiene vibrador.</string>
+    <string name="pref_sensor">Detección de movimientos bruscos (experimental)</string>
+    <string name="pref_sensor_desc">Usa el acelerómetro solo mientras la app está abierta para avisarte de frenadas o aceleraciones bruscas. No se guarda ni se envía ningún dato.</string>
+    <string name="pref_sensor_no_disponible">Este equipo no tiene acelerómetro.</string>
+    <string name="pref_sensor_eventos">Eventos detectados en esta sesión: %1$d</string>
+    <string name="pref_sensor_dialog_titulo">Función experimental</string>
+    <string name="pref_sensor_dialog_msg">Se activará el acelerómetro únicamente mientras VitaCar Smart esté abierta en pantalla. Los movimientos no se registran, no se guardan y no se envían a ningún servidor. La detección es aproximada y depende de cómo esté colocado el teléfono. Puedes desactivarla cuando quieras.</string>
+    <string name="pref_sensor_dialog_activar">Activar</string>
+    <string name="pref_sensor_dialog_cancelar">Cancelar</string>
+    <string name="aviso_movimiento_brusco">Movimiento brusco detectado (experimental)</string>
+</resources>

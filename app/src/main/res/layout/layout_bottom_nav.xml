@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.bottomnavigation.BottomNavigationView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/bottomNav"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/vc_white"
+    android:elevation="8dp"
+    app:itemActiveIndicatorStyle="@style/Widget.Material3.BottomNavigationView.ActiveIndicator"
+    app:itemIconTint="@color/vc_primary"
+    app:itemTextColor="@color/vc_dark"
+    app:labelVisibilityMode="labeled"
+    app:menu="@menu/bottom_nav_menu" />

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vc_primary">#2563EB</color>
+    <color name="vc_primary_dark">#1D4ED8</color>
+    <color name="vc_background">#F8F9FA</color>
+    <color name="vc_dark">#1E293B</color>
+    <color name="vc_text_secondary">#64748B</color>
+    <color name="vc_success">#16A34A</color>
+    <color name="vc_warning">#F59E0B</color>
+    <color name="vc_error">#DC2626</color>
+    <color name="vc_white">#FFFFFF</color>
+    <color name="vc_primary_light">#DBEAFE</color>
+    <color name="vc_success_light">#DCFCE7</color>
+    <color name="vc_warning_light">#FEF3C7</color>
+    <color name="vc_error_light">#FEE2E2</color>
+    <color name="vc_divider">#E2E8F0</color>
+</resources>
